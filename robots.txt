@@ -1,10 +1,15 @@
 User-agent: *
 Allow: /
+Disallow: /*.pdf
 Disallow: /*.pdf$
+Disallow: /*.md
+Disallow: /*.md$
 
 User-agent: Yandex
 Allow: /
+Disallow: /*.pdf
 Disallow: /*.pdf$
-Crawl-delay: 2
+Disallow: /*.md
+Disallow: /*.md$
 
 Sitemap: https://pppd.tech/sitemap.xml
